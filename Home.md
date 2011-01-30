@@ -9,10 +9,10 @@
 * Add pyBounjour so no ip address needs to be entered.
 
 ==PMS watched/unwatched==
-/:/scrobble?key= [ key ]&identifier=com.plexapp.plugins.library
-/:/unscrobble>  blah blah blah
+*/:/scrobble?key= [ key ]&identifier=com.plexapp.plugins.library
+*/:/unscrobble>  blah blah blah
 
 ==PMS resume==
-viewoffset in XML gives byte offset.  Add this to HTTP header info to request start time
-to set in PMS = /:/progress?key= [ key ]*identifier=com.plexapp.plugin.library&time= [ offset]
-not sure how to calc the offset though....
+*viewoffset in XML gives byte offset.  Add this to HTTP header info to request start time
+*to set in PMS = /:/progress?key= [ key ]*identifier=com.plexapp.plugin.library&time= [ offset]
+*not sure how to calc the offset though....
