@@ -2,6 +2,7 @@
 
 * Access to plugin.  Mostly done, but trouble getting Apple trailer to work.  ALso need to look at URL arg parsing
 * Updates into PMS for resume/watched.  (see below, need to understand offset calc thou)..
+** Check out a youtibe plugin that might display watched status, as I can't get icon to appear when set...
 * Need to add code to allow monitoring of the playing video (watched/resume), rather than just handing off to XBMC - check trat.tv for ideas (only if we can update)
 * Force library view code, might get around dummy movie file to active library..
 * may as well try and get music working too
