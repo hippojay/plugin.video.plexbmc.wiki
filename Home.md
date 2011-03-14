@@ -23,4 +23,4 @@ Resume currently done with player().seekTime(), which whilst a bit klunky works 
 Also, Plex sends a constant stream of updates to PMS (approx 1 every 5 seconds) whilst plexbmc only updates when the movies ends.  a constant update would mean more reliable tracking, but would this create an unneeded overhead.
 
 ==Transcode==
-Current transcode works, but requires a compatible player that can read the generated m3u8 playlist.  Currently XBMC cannot do this. The playlist can be played as a standard playlist, but introduced stuttering during the switch between TS files.
+Current transcode works, but requires a compatible player that can read the generated m3u8 playlist.  Currently XBMC cannot do this. The playlist can be played as a standard playlist, but introduced stuttering during the switch between TS files.  Implement proxy to catch files and feed seemlessly to XBMC..
