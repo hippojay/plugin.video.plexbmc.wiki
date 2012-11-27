@@ -6,8 +6,8 @@
 * enforce views in skins
 * Fix quartz skin integration setting item
 * transcode audio/mp3s ? (Might be plexpass only)
-* custom dialog boxes for selection screens (audio/subs/resume)
-* frodo branch with resume changes
-* look to add Quartz V3 skin
+* FRODO: custom dialog boxes for selection screens (audio/subs/resume)
+* FRODO: Resume changes
+* FRODO: look to finish Quartz V3 skin integration
 * Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)
-* Use sorttitle to sort items.
+* FRODO: Use sorttitle to sort items.
