@@ -1,6 +1,6 @@
 ==TO DO:==
 
-* Transcoding subtitles/audio
+* DONE: Transcoding subtitles/audio
 * DONE: Search menus in channels
 * DONE: Preference settings in Channels
 * enforce views in skins
