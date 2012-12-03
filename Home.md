@@ -11,3 +11,4 @@
 * FRODO: look to finish Quartz V3 skin integration
 * Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)
 * FRODO: Use sorttitle to sort items.
+* DONE - add music to Shelf
