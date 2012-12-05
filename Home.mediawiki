@@ -1,0 +1,14 @@
+==TO DO:==
+
+* <strike>DONE: Transcoding subtitles/audio</strike>
+* <strike>DONE: Search menus in channels</strike>
+* <strike>DONE: Preference settings in Channels</strike>
+* enforce views in skins
+* <strike>DONE - Fix quartz skin integration setting item</strike>
+* transcode audio/mp3s ? (Might be plexpass only)
+* FRODO: custom dialog boxes for selection screens (audio/subs/resume)
+* FRODO: Resume changes
+* FRODO: look to finish Quartz V3 skin integration
+* <strike>DONE - Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)</strike>
+* FRODO: Use sorttitle to sort items.
+* <strike>DONE - add music to Shelf</strike>
