@@ -6,9 +6,10 @@
 * <strike>DONE - enforce views in skins</strike>
 * <strike>DONE - Fix quartz skin integration setting item</strike>
 * transcode audio/mp3s ? (Might be plexpass only)
+* <strike>FRODO: implment addStreamInfo to allow media flag setting in all skins</strike>
 * FRODO: custom dialog boxes for selection screens (audio/subs/resume)
 * FRODO: Resume changes
-* FRODO: look to finish Quartz V3 skin integration
+* <strike>FRODO: look to finish Quartz V3 skin integration</strike>
 * <strike>DONE - Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)</strike>
 * FRODO: Use sorttitle to sort items.
 * <strike>DONE - add music to Shelf</strike>
