@@ -15,3 +15,4 @@
 * <strike>DONE - add music to Shelf</strike>
 * Publish as a player for plex iOS app (possibly)
 * mark all as watched
+* selectable sorts
