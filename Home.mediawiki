@@ -11,7 +11,7 @@
 * FRODO: Resume changes
 * <strike>FRODO: look to finish Quartz V3 skin integration</strike>
 * <strike>DONE - Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)</strike>
-* FRODO: Use sorttitle to sort items.
+* FRODO: Use sorttitle to sort items (not actually in frodo, seems to have been missed in code rejig)
 * <strike>DONE - add music to Shelf</strike>
 * Publish as a player for plex iOS app (possibly)
 * mark all as watched
