@@ -16,3 +16,4 @@
 * Publish as a player for plex iOS app (possibly)
 * mark all as watched
 * selectable sorts
+* capplication:process crash 
