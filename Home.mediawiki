@@ -17,3 +17,4 @@
 * mark all as watched
 * selectable sorts
 * capplication:process crash 
+* Set resume to 0 if restarting from beginning
