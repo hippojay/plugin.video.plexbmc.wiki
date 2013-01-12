@@ -18,3 +18,4 @@
 * selectable sorts
 * capplication:process crash 
 * Set resume to 0 if restarting from beginning
+* file path urlencode (ampersand in artist name)
