@@ -13,9 +13,9 @@
 * <strike>DONE - Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)</strike>
 * XBMC 13: Use sorttitle to sort items (not actually in frodo, seems to have been missed in code rejig)
 * <strike>DONE - add music to Shelf</strike>
-* Publish as a player for plex iOS app (possibly)
+* <strike>Publish as a player for plex iOS app (possibly)</strike>
 * mark all as watched
 * selectable sorts
-* capplication:process crash 
-* Set resume to 0 if restarting from beginning
-* file path urlencode (ampersand in artist name)
+* <strike>capplication:process crash </strike>
+* <strike>Set resume to 0 if restarting from beginning</strike>
+* <strike>file path urlencode (ampersand in artist name)</strike>
