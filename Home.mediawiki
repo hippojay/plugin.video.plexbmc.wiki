@@ -14,7 +14,7 @@
 * XBMC 13: Use sorttitle to sort items (not actually in frodo, seems to have been missed in code rejig)
 * <strike>DONE - add music to Shelf</strike>
 * <strike>Publish as a player for plex iOS app (possibly)</strike>
-* <strike>mark all as watched<strike> Will work if you choose to mark the upper level tv season or show as watched
+* <strike>mark all as watched<strike> Will work if you choose to mark the upper level tv season or show as watched</strike>
 * selectable sorts
 * <strike>capplication:process crash </strike>
 * <strike>Set resume to 0 if restarting from beginning</strike>
