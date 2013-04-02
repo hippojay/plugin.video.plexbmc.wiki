@@ -19,6 +19,8 @@
 * <strike>capplication:process crash </strike>
 * <strike>Set resume to 0 if restarting from beginning</strike>
 * <strike>file path urlencode (ampersand in artist name)</strike>
-* Fix music play back on remote
+* <strike>Fix music play back on remote</strike>
 * Global Search
-* locally defined server cache
+* <strike>locally defined server cache</strike>
+* migrate cache to database
+* allow Helper to set cache
