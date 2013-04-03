@@ -11,7 +11,7 @@
 * <strike>FRODO: Resume changes</strike>
 * <strike>FRODO: look to finish Quartz V3 skin integration</strike>
 * <strike>DONE - Finally see if I can get Quartz V3 shelf working (issues with loading images and infinite retries)</strike>
-* XBMC 13: Use sorttitle to sort items (not actually in frodo, seems to have been missed in code rejig)
+* <strike>XBMC 12.1: Use sorttitle to sort items (not actually in frodo, seems to have been missed in code rejig)</strike>
 * <strike>DONE - add music to Shelf</strike>
 * <strike>Publish as a player for plex iOS app (possibly)</strike>
 * <strike>mark all as watched -  Will work if you choose to mark the upper level tv season or show as watched</strike>
