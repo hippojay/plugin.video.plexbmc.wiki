@@ -24,3 +24,4 @@
 * <strike>locally defined server cache</strike>
 * migrate cache to database
 * allow Helper to set cache
+* <strike>"Play transcoded" context menu item</strike>
