@@ -20,8 +20,9 @@
 * <strike>Set resume to 0 if restarting from beginning</strike>
 * <strike>file path urlencode (ampersand in artist name)</strike>
 * <strike>Fix music play back on remote</strike>
-* Global Search
+* Global Search (may require custom window to display all results)
 * <strike>locally defined server cache</strike>
 * migrate cache to database
 * allow Helper to set cache
 * <strike>"Play transcoded" context menu item</strike>
+* resume dialog for shelf items (will require custom dialog box)
