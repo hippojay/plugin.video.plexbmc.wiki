@@ -1,11 +1,22 @@
 ==TO DO:==
-
+* Move plex_network to (a) plex helper to remove startup/discovery delays
+* use json to pass details between plugin runs (try to reduce URL encoding madness)
+* Move to Universal Transcoder (need to set platform to Plex Home Theater to fox server)
+* Cache section data after dict creation, but before addguiitems
+* Can i cache a listitem?
+* Try an intermediate page for to allow for semi-caching
+* Move display into class to allow single lookup and XML grab
+* Move transcoder into plexserver (cos thats the device doing the biz)
+* implement plexhome!!
+* migrate cache to database
+* allow Helper to set cache
+* Global Search (may require custom window to display all results)
+* transcode audio/mp3s ? (Might be plexpass only)
 * <strike>DONE: Transcoding subtitles/audio</strike>
 * <strike>DONE: Search menus in channels</strike>
 * <strike>DONE: Preference settings in Channels</strike>
 * <strike>DONE - enforce views in skins</strike>
 * <strike>DONE - Fix quartz skin integration setting item</strike>
-* transcode audio/mp3s ? (Might be plexpass only)
 * <strike>FRODO: implment addStreamInfo to allow media flag setting in all skins</strike>
 * <strike>FRODO: custom dialog boxes for selection screens (audio/subs/resume) - no longer required </strike>
 * <strike>FRODO: Resume changes</strike>
@@ -20,17 +31,6 @@
 * <strike>Set resume to 0 if restarting from beginning</strike>
 * <strike>file path urlencode (ampersand in artist name)</strike>
 * <strike>Fix music play back on remote</strike>
-* Global Search (may require custom window to display all results)
 * <strike>locally defined server cache</strike>
-* migrate cache to database
-* allow Helper to set cache
 * <strike>"Play transcoded" context menu item</strike>
 * <strike>resume dialog for shelf items (will require custom dialog box)</strike>
-* use json to pass details between plugin runs (try to reduce URL encoding madness)
-* Move to Universal Transcoder (need to set platform to Plex Home Theater to fox server)
-* Cache section data after dict creation, but before addguiitems
-* Can i cache a listitem?
-* Try an intermediate page for to allow for semi-caching
-* Move display into class to allow single lookup and XML grab
-* Move transcoder into plexserver (cos thats the device doing the biz)
-* implement plexhome!!
