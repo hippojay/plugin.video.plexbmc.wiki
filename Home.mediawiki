@@ -25,4 +25,12 @@
 * migrate cache to database
 * allow Helper to set cache
 * <strike>"Play transcoded" context menu item</strike>
-* resume dialog for shelf items (will require custom dialog box)
+* <strike>resume dialog for shelf items (will require custom dialog box)</strike>
+* use json to pass details between plugin runs (try to reduce URL encoding madness)
+* Move to Universal Transcoder (need to set platform to Plex Home Theater to fox server)
+* Cache section data after dict creation, but before addguiitems
+* Can i cache a listitem?
+* Try an intermediate page for to allow for semi-caching
+* Move display into class to allow single lookup and XML grab
+* Move transcoder into plexserver (cos thats the device doing the biz)
+* implement plexhome!!
