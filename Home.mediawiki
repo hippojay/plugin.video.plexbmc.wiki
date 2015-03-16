@@ -1,4 +1,5 @@
 ==TO DO:==
+* trailer searchers (rarflix/mb3 for help)
 * Move plex_network to (a) plex helper to remove startup/discovery delays
 * use json to pass details between plugin runs (try to reduce URL encoding madness) [helix-json - not going well]
 * <strike>Move to Universal Transcoder (need to set platform to Plex Home Theater to fox server)</strike>
