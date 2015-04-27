@@ -1,14 +1,14 @@
 ==TO DO:==
 * trailer searchers (rarflix/mb3 for help)
 * Move plex_network to (a) plex helper to remove startup/discovery delays
-* use json to pass details between plugin runs (try to reduce URL encoding madness) [helix-json - not going well]
+* </strike>use json to pass details between plugin runs (try to reduce URL encoding madness) [helix-json - not possible without huge performance hit..huge!!]</strike>
 * <strike>Move to Universal Transcoder (need to set platform to Plex Home Theater to fox server)</strike>
 * Cache section data after dict creation, but before addguiitems
 * Can i cache a listitem?
 * Try an intermediate page for to allow for semi-caching
 * Move display into class to allow single lookup and XML grab
 * <strike>Move transcoder into plexserver (cos thats the device doing the biz)</strike>
-* implement plexhome!!
+* <strike>implement plexhome!!</strike>
 * migrate cache to database
 * allow Helper to set cache
 * Global Search (may require custom window to display all results)
